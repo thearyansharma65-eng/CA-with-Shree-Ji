@@ -3,150 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CA Aspirant Hub - Your Ultimate Study Partner</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        body {
-            background-color: #f8fafc;
-            color: #1e293b;
-        }
-        /* Navbar */
-        nav {
-            background-color: #0f172a;
-            color: white;
-            padding: 20px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        nav h2 {
-            font-size: 22px;
-            color: #38bdf8;
-        }
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 25px;
-        }
-        nav ul li a {
-            color: white;
-            text-decoration: none;
-            font-size: 16px;
-            transition: 0.3s;
-        }
-        nav ul li a:hover {
-            color: #38bdf8;
-        }
-        /* Hero Section */
-        .hero {
-            text-align: center;
-            padding: 80px 20px;
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-            color: white;
-        }
-        .hero h1 {
-            font-size: 42px;
-            margin-bottom: 15px;
-        }
-        .hero p {
-            font-size: 18px;
-            color: #94a3b8;
-            margin-bottom: 30px;
-        }
-        .btn {
-            display: inline-block;
-            padding: 12px 30px;
-            background-color: #2563eb;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-        .btn:hover {
-            background-color: #1d4ed8;
-        }
-        /* Levels Section */
-        .levels {
-            max-width: 1100px;
-            margin: 50px auto;
-            padding: 0 20px;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 25px;
-        }
-        .card {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-            text-align: center;
-            border-top: 4px solid #2563eb;
-        }
-        .card h3 {
-            font-size: 24px;
-            margin-bottom: 15px;
-            color: #0f172a;
-        }
-        .card p {
-            color: #64748b;
-            font-size: 15px;
-            margin-bottom: 20px;
-        }
-        .card a {
-            color: #2563eb;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        .card a:hover {
-            text-decoration: underline;
-        }
-    </style>
+    <title>CA with Shree Ji</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navigation Bar -->
-    <nav>
-        <h2>CA Hub</h2>
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Foundation</a></li>
-            <li><a href="#">Intermediate</a></li>
-            <li><a href="#">Final</a></li>
-            <li><a href="#">Login</a></li>
-        </ul>
-    </nav>
+    <!-- Glowing Background Blur Circles -->
+    <div class="bg-circle"></div>
+    <div class="bg-circle"></div>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <div class="logo">CA with Shree Ji</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#materials">Study Material</a></li>
+                <li><a href="login.html" class="login-btn">Login</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <!-- Hero Section -->
-    <div class="hero">
-        <h1>Crack CA Exams with Confidence</h1>
-        <p>Get Chapter-wise Notes, ICAI Updates, MTPs, and Study Timetable at One Place.</p>
-        <a href="#" class="btn">Explore Resources</a>
-    </div>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Master Chartered Accountancy with Expert Guidance</h1>
+            <p>Your ultimate destination for CA Foundation, Inter, and Final preparation. Structured notes, video lectures, and test series.</p>
+            <a href="login.html" class="btn-primary">Get Started</a>
+        </div>
+    </section>
 
-    <!-- CA Levels Cards -->
-    <div class="levels">
-        <div class="card">
-            <h3>CA Foundation</h3>
-            <p>Accounts, Business Laws, Quantitative Aptitude & Economics notes and mock tests.</p>
-            <a href="#">View Material &rarr;</a>
+    <!-- Levels / Courses Section -->
+    <section id="courses" class="levels-section">
+        <h2>CA Examination Levels</h2>
+        <div class="levels">
+            <div class="card">
+                <h3>CA Foundation</h3>
+                <p>Accounting, Business Laws, Quantitative Aptitude, and Business Economics resources.</p>
+                <a href="#">View Material &rarr;</a>
+            </div>
+            <div class="card">
+                <h3>CA Intermediate</h3>
+                <p>Advanced Accounting, Corporate Laws, Taxation, Costing, Auditing, FM & SM resources.</p>
+                <a href="#">View Material &rarr;</a>
+            </div>
+            <div class="card">
+                <h3>CA Final</h3>
+                <p>Financial Reporting, Direct/Indirect Tax, SFM and Audit material.</p>
+                <a href="#">View Material &rarr;</a>
+            </div>
         </div>
-        <div class="card">
-            <h3>CA Intermediate</h3>
-            <p>Advanced Accounting, Taxation, Costing, Auditing, FM & SM resources.</p>
-            <a href="#">View Material &rarr;</a>
-        </div>
-        <div class="card">
-            <h3>CA Final</h3>
-            <p>Financial Reporting, Direct/Indirect Tax, SFM and Audit material.</p>
-            <a href="#">View Material &rarr;</a>
-        </div>
-    </div>
+    </section>
 
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 CA with Shree Ji. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
